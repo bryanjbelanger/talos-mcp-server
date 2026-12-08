@@ -1,0 +1,14 @@
+{
+  "name": "talos",
+  "displayName": "Talos Cluster",
+  "version": "1.0.0",
+  "description": "Talos Linux Kubernetes cluster bring-up skill. Pairs with the talos MCP server, installed separately from the MCP Registry (io.github.bryanjbelanger/talos-mcp-server).",
+  "author": {
+    "name": "Bryan Belanger",
+    "url": "https://github.com/bryanjbelanger"
+  },
+  "homepage": "https://github.com/bryanjbelanger/talos-mcp-server",
+  "repository": "https://github.com/bryanjbelanger/talos-mcp-server",
+  "license": "MIT",
+  "keywords": ["talos", "kubernetes", "cluster", "skill", "workflow"]
+}

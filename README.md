@@ -59,7 +59,16 @@ Verify with `claude mcp list` (`✔ Connected`), then restart the session.
 
 ## Bundled skill
 
-[`skills/talos-cluster`](skills/talos-cluster/SKILL.md) — the end-to-end procedure: provision nodes via the virtualbox MCP server, configure and bootstrap via this one. Install by copying (or symlinking) into `~/.claude/skills/`.
+[`skills/talos-cluster`](skills/talos-cluster/SKILL.md) — the end-to-end procedure: provision nodes via a hypervisor MCP server, configure and bootstrap via this one.
+
+This repo doubles as a **skill-only Claude Code plugin** ([`.claude-plugin/plugin.json`](.claude-plugin/plugin.json)) — it ships the skill, not the MCP server (the server stays a standalone MCP Registry install; the skill's preflight checks it's present). Install via the [belanger-tools marketplace](https://github.com/bryanjbelanger/belanger-plugins):
+
+```
+/plugin marketplace add bryanjbelanger/belanger-plugins
+/plugin install talos@belanger-tools     # skill available as /talos:talos-cluster
+```
+
+Or, without the marketplace, copy/symlink `skills/talos-cluster` into `~/.claude/skills/`.
 
 ## License
 
